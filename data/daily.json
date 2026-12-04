@@ -1,6 +1,45 @@
 {
- "date": "2026-12-03",
- "ts": "2026-12-03T03:41:58.685Z",
- "remaining": "476",
- "coupon": null
+ "date": "2026-12-04",
+ "ts": "2026-12-04T05:07:50.264Z",
+ "remaining": "464",
+ "coupon": {
+  "p": 0.2831887884053028,
+  "odds": 3.034,
+  "legs": [
+   {
+    "id": "7a3763ed676aa657abff78f841bb851c",
+    "sport": "soccer_italy_serie_a",
+    "market": "h2h",
+    "point": null,
+    "outcome": "AS Roma",
+    "pick": "2 (AS Roma)",
+    "home": "Bologna",
+    "away": "AS Roma",
+    "time": "2026-12-04T19:45:00Z",
+    "league": "Serie A",
+    "p": 0.5640823907708198,
+    "odds": 1.64,
+    "book": "Betclic",
+    "n": 24,
+    "src": "Pinnacle + Betfair + Matchbook"
+   },
+   {
+    "id": "ae879dadcd548f1a496b6751b4d85bff",
+    "sport": "soccer_spain_la_liga",
+    "market": "h2h",
+    "point": null,
+    "outcome": "Alavés",
+    "pick": "1 (Alavés)",
+    "home": "Alavés",
+    "away": "Espanyol",
+    "time": "2026-12-04T20:00:00Z",
+    "league": "La Liga",
+    "p": 0.502034442199702,
+    "odds": 1.85,
+    "book": "Betclic",
+    "n": 20,
+    "src": "Pinnacle + Betfair + Matchbook"
+   }
+  ]
+ }
 }

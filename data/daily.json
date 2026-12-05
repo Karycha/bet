@@ -1,44 +1,27 @@
 {
- "date": "2026-12-04",
- "ts": "2026-12-04T05:07:50.264Z",
- "remaining": "464",
+ "date": "2026-12-05",
+ "ts": "2026-12-05T13:13:16.651Z",
+ "remaining": "452",
  "coupon": {
-  "p": 0.2831887884053028,
-  "odds": 3.034,
+  "p": 0.48148566427840506,
+  "odds": 1.97,
   "legs": [
    {
-    "id": "7a3763ed676aa657abff78f841bb851c",
-    "sport": "soccer_italy_serie_a",
+    "id": "52ae2e941683c481406b9de58cd3baa3",
+    "sport": "icehockey_nhl",
     "market": "h2h",
     "point": null,
-    "outcome": "AS Roma",
-    "pick": "2 (AS Roma)",
-    "home": "Bologna",
-    "away": "AS Roma",
-    "time": "2026-12-04T19:45:00Z",
-    "league": "Serie A",
-    "p": 0.5640823907708198,
-    "odds": 1.64,
+    "outcome": "Boston Bruins",
+    "pick": "1 (Boston Bruins) · z dogrywką",
+    "home": "Boston Bruins",
+    "away": "Detroit Red Wings",
+    "time": "2026-12-05T18:10:00Z",
+    "league": "NHL",
+    "p": 0.48148566427840506,
+    "odds": 1.97,
     "book": "Betclic",
-    "n": 24,
-    "src": "Pinnacle + Betfair + Matchbook"
-   },
-   {
-    "id": "ae879dadcd548f1a496b6751b4d85bff",
-    "sport": "soccer_spain_la_liga",
-    "market": "h2h",
-    "point": null,
-    "outcome": "Alavés",
-    "pick": "1 (Alavés)",
-    "home": "Alavés",
-    "away": "Espanyol",
-    "time": "2026-12-04T20:00:00Z",
-    "league": "La Liga",
-    "p": 0.502034442199702,
-    "odds": 1.85,
-    "book": "Betclic",
-    "n": 20,
-    "src": "Pinnacle + Betfair + Matchbook"
+    "n": 12,
+    "src": "mediana 12 buk."
    }
   ]
  }

@@ -1,6 +1,28 @@
 {
- "date": "2026-12-11",
- "ts": "2026-12-11T20:44:33.433Z",
- "remaining": "380",
- "coupon": null
+ "date": "2026-12-12",
+ "ts": "2026-12-12T19:29:55.028Z",
+ "remaining": "368",
+ "coupon": {
+  "p": 0.45490171338377255,
+  "odds": 2.08,
+  "legs": [
+   {
+    "id": "841609ac3b663bebe3c992a14ad278a8",
+    "sport": "icehockey_nhl",
+    "market": "h2h",
+    "point": null,
+    "outcome": "Tampa Bay Lightning",
+    "pick": "1 (Tampa Bay Lightning) · z dogrywką",
+    "home": "Tampa Bay Lightning",
+    "away": "Pittsburgh Penguins",
+    "time": "2026-12-12T20:40:00Z",
+    "league": "NHL",
+    "p": 0.45490171338377255,
+    "odds": 2.08,
+    "book": "Betclic",
+    "n": 12,
+    "src": "mediana 12 buk."
+   }
+  ]
+ }
 }

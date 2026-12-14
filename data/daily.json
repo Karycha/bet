@@ -1,28 +1,6 @@
 {
- "date": "2026-12-13",
- "ts": "2026-12-13T18:58:49.011Z",
- "remaining": "356",
- "coupon": {
-  "p": 0.4538490672676991,
-  "odds": 2.05,
-  "legs": [
-   {
-    "id": "da1f721bc9aa6db90dd73d1f7796417b",
-    "sport": "basketball_nba",
-    "market": "h2h",
-    "point": null,
-    "outcome": "Detroit Pistons",
-    "pick": "2 (Detroit Pistons) · z dogrywką",
-    "home": "Indiana Pacers",
-    "away": "Detroit Pistons",
-    "time": "2026-12-13T22:10:00Z",
-    "league": "NBA",
-    "p": 0.4538490672676991,
-    "odds": 2.05,
-    "book": "Betclic",
-    "n": 25,
-    "src": "Matchbook + Pinnacle + Betfair"
-   }
-  ]
- }
+ "date": "2026-12-14",
+ "ts": "2026-12-14T20:41:46.451Z",
+ "remaining": "344",
+ "coupon": null
 }

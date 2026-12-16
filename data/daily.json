@@ -1,6 +1,28 @@
 {
- "date": "2026-12-14",
- "ts": "2026-12-14T20:41:46.451Z",
- "remaining": "344",
- "coupon": null
+ "date": "2026-12-16",
+ "ts": "2026-12-16T00:14:07.014Z",
+ "remaining": "332",
+ "coupon": {
+  "p": 0.486706486626257,
+  "odds": 1.95,
+  "legs": [
+   {
+    "id": "130069486e99bdf2dc3c88b92df01ba3",
+    "sport": "icehockey_nhl",
+    "market": "h2h",
+    "point": null,
+    "outcome": "Minnesota Wild",
+    "pick": "1 (Minnesota Wild) · z dogrywką",
+    "home": "Minnesota Wild",
+    "away": "Toronto Maple Leafs",
+    "time": "2026-12-16T01:10:00Z",
+    "league": "NHL",
+    "p": 0.486706486626257,
+    "odds": 1.95,
+    "book": "Betclic",
+    "n": 12,
+    "src": "mediana 12 buk."
+   }
+  ]
+ }
 }

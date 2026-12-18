@@ -1,6 +1,28 @@
 {
- "date": "2026-12-17",
- "ts": "2026-12-17T10:54:00.585Z",
- "remaining": "308",
- "coupon": null
+ "date": "2026-12-18",
+ "ts": "2026-12-18T10:28:23.399Z",
+ "remaining": "296",
+ "coupon": {
+  "p": 0.4604797964615654,
+  "odds": 2.07,
+  "legs": [
+   {
+    "id": "a59c135ff20f24b122d68dc19653f8b5",
+    "sport": "soccer_italy_serie_a",
+    "market": "h2h",
+    "point": null,
+    "outcome": "Lazio",
+    "pick": "2 (Lazio)",
+    "home": "Frosinone",
+    "away": "Lazio",
+    "time": "2026-12-18T17:30:00Z",
+    "league": "Serie A",
+    "p": 0.4604797964615654,
+    "odds": 2.07,
+    "book": "Betclic",
+    "n": 25,
+    "src": "Pinnacle + Betfair + Matchbook"
+   }
+  ]
+ }
 }

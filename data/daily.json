@@ -1,27 +1,27 @@
 {
- "date": "2026-12-18",
- "ts": "2026-12-18T10:28:23.399Z",
- "remaining": "296",
+ "date": "2026-12-19",
+ "ts": "2026-12-19T09:58:13.508Z",
+ "remaining": "284",
  "coupon": {
-  "p": 0.4604797964615654,
-  "odds": 2.07,
+  "p": 0.4737993347560166,
+  "odds": 2.02,
   "legs": [
    {
-    "id": "a59c135ff20f24b122d68dc19653f8b5",
-    "sport": "soccer_italy_serie_a",
+    "id": "fc73f0c76cc7c7d2a4c371486578dddd",
+    "sport": "soccer_epl",
     "market": "h2h",
     "point": null,
-    "outcome": "Lazio",
-    "pick": "2 (Lazio)",
-    "home": "Frosinone",
-    "away": "Lazio",
-    "time": "2026-12-18T17:30:00Z",
-    "league": "Serie A",
-    "p": 0.4604797964615654,
-    "odds": 2.07,
+    "outcome": "Brentford",
+    "pick": "1 (Brentford)",
+    "home": "Brentford",
+    "away": "Newcastle United",
+    "time": "2026-12-19T12:30:00Z",
+    "league": "Premier League",
+    "p": 0.4737993347560166,
+    "odds": 2.02,
     "book": "Betclic",
     "n": 25,
-    "src": "Pinnacle + Betfair + Matchbook"
+    "src": "Betfair + Pinnacle + Matchbook"
    }
   ]
  }

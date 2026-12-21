@@ -1,44 +1,27 @@
 {
- "date": "2026-12-20",
- "ts": "2026-12-20T10:01:58.667Z",
- "remaining": "272",
+ "date": "2026-12-21",
+ "ts": "2026-12-21T11:42:22.783Z",
+ "remaining": "260",
  "coupon": {
-  "p": 0.47084215223539516,
-  "odds": 1.9832,
+  "p": 0.5044629405358717,
+  "odds": 1.96,
   "legs": [
    {
-    "id": "28bfbdee12aebdbb2d7447d3b355f1ef",
+    "id": "757d17128db67ba3b3eb351149229ff8",
     "sport": "soccer_spain_la_liga",
     "market": "h2h",
     "point": null,
-    "outcome": "Rayo Vallecano",
-    "pick": "1 (Rayo Vallecano)",
-    "home": "Rayo Vallecano",
-    "away": "Málaga",
-    "time": "2026-12-20T13:00:00Z",
+    "outcome": "Athletic Bilbao",
+    "pick": "1 (Athletic Bilbao)",
+    "home": "Athletic Bilbao",
+    "away": "Real Betis",
+    "time": "2026-12-21T20:00:00Z",
     "league": "La Liga",
-    "p": 0.6509389434086363,
-    "odds": 1.48,
+    "p": 0.5044629405358717,
+    "odds": 1.96,
     "book": "Betclic",
     "n": 21,
     "src": "Pinnacle + Betfair + Matchbook"
-   },
-   {
-    "id": "b6dbc24afd9de9febdc6ca54794f18b1",
-    "sport": "basketball_nba",
-    "market": "h2h",
-    "point": null,
-    "outcome": "Houston Rockets",
-    "pick": "2 (Houston Rockets) · z dogrywką",
-    "home": "Toronto Raptors",
-    "away": "Houston Rockets",
-    "time": "2026-12-20T20:40:00Z",
-    "league": "NBA",
-    "p": 0.7233276745893158,
-    "odds": 1.34,
-    "book": "Betclic",
-    "n": 24,
-    "src": "Betfair + Matchbook + Pinnacle"
    }
   ]
  }

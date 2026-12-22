@@ -1,28 +1,6 @@
 {
- "date": "2026-12-21",
- "ts": "2026-12-21T11:42:22.783Z",
- "remaining": "260",
- "coupon": {
-  "p": 0.5044629405358717,
-  "odds": 1.96,
-  "legs": [
-   {
-    "id": "757d17128db67ba3b3eb351149229ff8",
-    "sport": "soccer_spain_la_liga",
-    "market": "h2h",
-    "point": null,
-    "outcome": "Athletic Bilbao",
-    "pick": "1 (Athletic Bilbao)",
-    "home": "Athletic Bilbao",
-    "away": "Real Betis",
-    "time": "2026-12-21T20:00:00Z",
-    "league": "La Liga",
-    "p": 0.5044629405358717,
-    "odds": 1.96,
-    "book": "Betclic",
-    "n": 21,
-    "src": "Pinnacle + Betfair + Matchbook"
-   }
-  ]
- }
+ "date": "2026-12-22",
+ "ts": "2026-12-22T11:24:44.640Z",
+ "remaining": "248",
+ "coupon": null
 }

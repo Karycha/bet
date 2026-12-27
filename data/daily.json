@@ -1,27 +1,27 @@
 {
- "date": "2026-12-26",
- "ts": "2026-12-26T10:54:59.392Z",
- "remaining": "200",
+ "date": "2026-12-27",
+ "ts": "2026-12-27T11:04:39.737Z",
+ "remaining": "188",
  "coupon": {
-  "p": 0.4818763369606096,
-  "odds": 1.98,
+  "p": 0.4648852104662749,
+  "odds": 2.05,
   "legs": [
    {
-    "id": "ea74062cacb8d0c5b9267b578f2c63db",
-    "sport": "soccer_epl",
+    "id": "1e8d56ec5f70293f01479836b0851ced",
+    "sport": "icehockey_nhl",
     "market": "h2h",
     "point": null,
-    "outcome": "Manchester City",
-    "pick": "2 (Manchester City)",
-    "home": "Newcastle United",
-    "away": "Manchester City",
-    "time": "2026-12-26T20:00:00Z",
-    "league": "Premier League",
-    "p": 0.4818763369606096,
-    "odds": 1.98,
+    "outcome": "Philadelphia Flyers",
+    "pick": "2 (Philadelphia Flyers) · z dogrywką",
+    "home": "Chicago Blackhawks",
+    "away": "Philadelphia Flyers",
+    "time": "2026-12-27T20:10:00Z",
+    "league": "NHL",
+    "p": 0.4648852104662749,
+    "odds": 2.05,
     "book": "Betclic",
-    "n": 25,
-    "src": "Pinnacle + Betfair + Matchbook"
+    "n": 12,
+    "src": "mediana 12 buk."
    }
   ]
  }

@@ -1,27 +1,27 @@
 {
- "date": "2026-12-30",
- "ts": "2026-12-30T11:46:33.704Z",
- "remaining": "152",
+ "date": "2026-12-31",
+ "ts": "2026-12-31T12:09:47.702Z",
+ "remaining": "140",
  "coupon": {
-  "p": 0.48009445913449944,
-  "odds": 1.97,
+  "p": 0.4714768565495258,
+  "odds": 2,
   "legs": [
    {
-    "id": "7173e037440dfe4d2677523af25d7a9c",
-    "sport": "soccer_epl",
+    "id": "7f574a0b266a333e413928b1db45dea6",
+    "sport": "icehockey_nhl",
     "market": "h2h",
     "point": null,
-    "outcome": "Newcastle United",
-    "pick": "1 (Newcastle United)",
-    "home": "Newcastle United",
-    "away": "Nottingham Forest",
-    "time": "2026-12-30T19:30:00Z",
-    "league": "Premier League",
-    "p": 0.48009445913449944,
-    "odds": 1.97,
+    "outcome": "Vegas Golden Knights",
+    "pick": "1 (Vegas Golden Knights) · z dogrywką",
+    "home": "Vegas Golden Knights",
+    "away": "St Louis Blues",
+    "time": "2026-12-31T20:10:00Z",
+    "league": "NHL",
+    "p": 0.4714768565495258,
+    "odds": 2,
     "book": "Betclic",
-    "n": 24,
-    "src": "Pinnacle + Betfair + Matchbook"
+    "n": 12,
+    "src": "mediana 12 buk."
    }
   ]
  }
